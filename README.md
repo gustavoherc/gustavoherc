@@ -7,11 +7,7 @@
 <a href="https://www.linkedin.com/in/gustavo-h-carvalho2007/"><img src="https://img.shields.io/badge/LINKEDIN-a855f7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;<a href="mailto:gustacarvalho070@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1229?style=for-the-badge&logo=gmail&logoColor=c4b5fd" alt="Email"></a>&nbsp;<a href="https://www.instagram.com/gustavoherc/"><img src="https://img.shields.io/badge/INSTAGRAM-1a1229?style=for-the-badge&logo=instagram&logoColor=c4b5fd" alt="Instagram"></a>&nbsp;<a href="https://github.com/gustavoherc?tab=followers"><img src="https://img.shields.io/github/followers/gustavoherc?label=SEGUIDORES&style=for-the-badge&logo=github&logoColor=c4b5fd&color=2e1a4f&labelColor=1a1229" alt="Seguidores"></a>
 
 <br><br>
-
-<code>Da lógica ao código. Do terminal à interface.</code>
-
 </div>
-
 <br>
 
 ## 01 / Sobre mim
