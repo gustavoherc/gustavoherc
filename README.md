@@ -17,10 +17,10 @@
 ## 01 / Sobre mim
 
 Estudante de **Ciência da Computação**, no **2º período**, aprendendo na prática: cada matéria vira um projeto.
-Gosto de entender como as coisas funcionam por baixo — de **C** e ponteiros até interfaces gráficas e páginas web.
+Meu foco hoje é **Python**: gosto de entender a lógica por trás de cada problema e transformar isso em código.
 
-- Construindo projetos que resolvem problemas reais do dia a dia no campus
-- Estudando **estruturas de dados**, **lógica de programação** e **desenvolvimento web**
+- Estudando **lógica de programação**, **algoritmos** e **estruturas de dados**
+- Praticando **Python** todos os dias, um exercício de cada vez
 - Trabalhando em equipe e aprendendo a organizar código para outras pessoas lerem
 
 <br>
@@ -28,7 +28,7 @@ Gosto de entender como as coisas funcionam por baixo — de **C** e ponteiros at
 ## 02 / Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,git,github,vscode&theme=dark" alt="C, C++, Python, JavaScript, HTML, CSS, Git, GitHub, VS Code">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub, VS Code">
 </p>
 
 <br>

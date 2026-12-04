@@ -83,7 +83,7 @@
   </g>
   <g>
     <rect x="60" y="296" width="560" height="1" fill="#a78bfa" fill-opacity="0.22"/>
-    <text x="60" y="334" class="mono" font-size="14" fill="#9d93c0" letter-spacing="2.5">C <tspan fill="#6d5fa0">/</tspan> C++ <tspan fill="#6d5fa0">/</tspan> JAVASCRIPT <tspan fill="#6d5fa0">/</tspan> PYTHON</text>
+    <text x="60" y="334" class="mono" font-size="14" fill="#9d93c0" letter-spacing="2.5">PYTHON <tspan fill="#6d5fa0">/</tspan> LÓGICA <tspan fill="#6d5fa0">/</tspan> ALGORITMOS</text>
   </g>
 
   <!-- janela de codigo -->
@@ -94,14 +94,14 @@
     <circle cx="792" cy="122" r="5" fill="#a855f7"/>
     <circle cx="810" cy="122" r="5" fill="#a78bfa" fill-opacity="0.5"/>
     <circle cx="828" cy="122" r="5" fill="#a78bfa" fill-opacity="0.25"/>
-    <text x="1112" y="127" text-anchor="end" class="mono" font-size="12" fill="#7c6fae">gustavo.c</text>
+    <text x="1112" y="127" text-anchor="end" class="mono" font-size="12" fill="#7c6fae">gustavo.py</text>
 
     <g class="mono" font-size="15">
-      <text x="792" y="174"><tspan fill="#c084fc">struct</tspan><tspan fill="#e9e5ff"> Dev gustavo = {</tspan></text>
-      <text x="812" y="202"><tspan fill="#9d93c0">.curso</tspan><tspan fill="#e9e5ff"> = </tspan><tspan fill="#d8b4fe">"CC"</tspan><tspan fill="#e9e5ff">,</tspan></text>
-      <text x="812" y="230"><tspan fill="#9d93c0">.periodo</tspan><tspan fill="#e9e5ff"> = </tspan><tspan fill="#f0abfc">2</tspan><tspan fill="#e9e5ff">,</tspan></text>
-      <text x="812" y="258"><tspan fill="#9d93c0">.foco</tspan><tspan fill="#e9e5ff"> = </tspan><tspan fill="#d8b4fe">"aprender"</tspan></text>
-      <text x="792" y="286"><tspan fill="#e9e5ff">};</tspan><tspan dx="6" fill="#c084fc" class="cursor">▍</tspan></text>
+      <text x="792" y="174"><tspan fill="#e9e5ff">gustavo = {</tspan></text>
+      <text x="812" y="202"><tspan fill="#d8b4fe">"curso"</tspan><tspan fill="#e9e5ff">: </tspan><tspan fill="#d8b4fe">"CC"</tspan><tspan fill="#e9e5ff">,</tspan></text>
+      <text x="812" y="230"><tspan fill="#d8b4fe">"periodo"</tspan><tspan fill="#e9e5ff">: </tspan><tspan fill="#f0abfc">2</tspan><tspan fill="#e9e5ff">,</tspan></text>
+      <text x="812" y="258"><tspan fill="#d8b4fe">"foco"</tspan><tspan fill="#e9e5ff">: </tspan><tspan fill="#d8b4fe">"Python"</tspan><tspan fill="#e9e5ff">,</tspan></text>
+      <text x="792" y="286"><tspan fill="#e9e5ff">}</tspan><tspan dx="6" fill="#c084fc" class="cursor">▍</tspan></text>
     </g>
   </g>
 </svg>
