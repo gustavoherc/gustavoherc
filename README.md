@@ -11,7 +11,7 @@
 
 <br>
 
-## 01 / Agora
+## 01 / Now
 
 <img src="./assets/agora.svg" alt="Estudando Python e JavaScript, aprendendo lógica e algoritmos, Ciência da Computação 2º período" width="100%">
 
@@ -25,13 +25,13 @@
 
 <br>
 
-## 03 / Números
+## 03 / Numbers
 
 <img src="https://raw.githubusercontent.com/gustavoherc/gustavoherc/output/stats.svg" alt="Estatísticas do GitHub" width="100%">
 
 <br>
 
-## 04 / Atividade
+## 04 / Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/gustavoherc/gustavoherc/output/snake-roxa.svg" alt="Cobrinha comendo o gráfico de contribuições" width="100%">
