@@ -23,11 +23,31 @@
 
 <br>
 
-## 02 / Stack
+## 02 / Tech stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,git,github,vscode&theme=dark" alt="Python, JavaScript, Git, GitHub, VS Code">
-</p>
+<div align="center">
+
+<h3>Languages</h3>
+<img src="https://skillicons.dev/icons?i=python,js&theme=dark" alt="Python, JavaScript">
+<br>
+<sub>Python &nbsp;·&nbsp; JavaScript</sub>
+
+<h3>Frontend</h3>
+<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" alt="React, HTML5, CSS3">
+<br>
+<sub>React &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3</sub>
+
+<h3>Backend &amp; database</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Node.js, MySQL">
+<br>
+<sub>Node.js &nbsp;·&nbsp; MySQL</sub>
+
+<h3>Tools &amp; deploy</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" alt="Git, GitHub, Vercel, VS Code">
+<br>
+<sub>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; Vercel &nbsp;·&nbsp; VS Code</sub>
+
+</div>
 
 <br>
 
