@@ -147,7 +147,7 @@ def svg(d):
   <rect x="1.5" y="1.5" width="917" height="297" rx="20" fill="none" stroke="url(#borda)"/>
 
   <circle cx="44" cy="50" r="5" fill="#c084fc" class="pulso"/>
-  <text x="58" y="55" class="mono" font-size="13" font-weight="700" fill="#d8b4fe" letter-spacing="2.5">GITHUB EM NÚMEROS</text>
+  <text x="58" y="55" class="mono" font-size="13" font-weight="700" fill="#d8b4fe" letter-spacing="2.5">GITHUB IN NUMBERS</text>
   <text x="884" y="55" text-anchor="end" class="mono" font-size="11" fill="#6d5fa0">atualizado {atualizado:%d/%m %H:%M}</text>
 
   {''.join(blocos)}
