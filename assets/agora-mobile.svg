@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-label="Now: studying Python and JavaScript, logic and algorithms, Computer Science 2nd semester">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0713"/><stop offset="1" stop-color="#120b20"/></linearGradient>
+    <radialGradient id="luz" cx="0" cy="1" r="0.8"><stop offset="0" stop-color="#c026d3" stop-opacity="0.16"/><stop offset="1" stop-color="#c026d3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="borda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc" stop-opacity="0.6"/><stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.12"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/></linearGradient>
+    <clipPath id="topo"><rect x="1" y="1" width="638" height="56"/></clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .cursor { animation: pisca 1.1s steps(1) infinite; }
+      @keyframes pisca { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="638" height="558" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="638" height="558" rx="24" fill="url(#luz)"/>
+  <rect x="1" y="1" width="638" height="558" rx="24" fill="#a78bfa" fill-opacity="0.06" clip-path="url(#topo)"/>
+  <rect x="1" y="57" width="638" height="1" fill="#a78bfa" fill-opacity="0.2"/>
+  <rect x="1.5" y="1.5" width="637" height="557" rx="24" fill="none" stroke="url(#borda)" stroke-width="1.4"/>
+
+  <circle cx="34" cy="29" r="7.5" fill="#f472b6"/>
+  <circle cx="58" cy="29" r="7.5" fill="#c084fc"/>
+  <circle cx="82" cy="29" r="7.5" fill="#818cf8"/>
+  <text x="320" y="35" text-anchor="middle" class="mono" font-size="16" fill="#8b7fbf">gustavo@cc: ~</text>
+
+  <g class="mono">
+    <text x="34" y="108" font-size="22"><tspan fill="#4ade80">➜</tspan><tspan fill="#c084fc"> ~ </tspan><tspan fill="#ece8ff">gustavo --now</tspan></text>
+
+    <text x="34" y="164" font-size="17" fill="#8b7fbf"><tspan fill="#c084fc">▸ </tspan>Studying</text>
+    <text x="58" y="196" font-size="22" font-weight="700"><tspan fill="#f5f3ff">Python</tspan><tspan fill="#6d5fa0"> · </tspan><tspan fill="#f5f3ff">JavaScript</tspan></text>
+
+    <text x="34" y="248" font-size="17" fill="#8b7fbf"><tspan fill="#c084fc">▸ </tspan>Learning</text>
+    <text x="58" y="280" font-size="21" fill="#ece8ff">Logic, algorithms and data structures</text>
+
+    <text x="34" y="332" font-size="17" fill="#8b7fbf"><tspan fill="#c084fc">▸ </tspan>Major</text>
+    <text x="58" y="364" font-size="21"><tspan fill="#ece8ff">Computer Science </tspan><tspan fill="#6d5fa0">— </tspan><tspan fill="#f0abfc">2nd semester</tspan></text>
+
+    <text x="34" y="416" font-size="17" fill="#8b7fbf"><tspan fill="#c084fc">▸ </tspan>Goal</text>
+    <text x="58" y="448" font-size="21" fill="#ece8ff">Build projects that solve real problems</text>
+
+    <text x="34" y="512" font-size="22"><tspan fill="#4ade80">➜</tspan><tspan fill="#c084fc"> ~ </tspan><tspan fill="#c084fc" class="cursor">▍</tspan></text>
+  </g>
+</svg>

@@ -86,7 +86,17 @@ def sequencias(dias):
     return seq, maior
 
 
-def svg(d):
+# medidas do card: largo (computador) e vertical (celular)
+LAYOUTS = {
+    "largo": dict(W=920, H=300, cols=3, bw=156, bh=78, x0=36, dx=168, y0=92, dy=92, fl=10.5, fv=26, lx=16, ly=30, vy=62,
+                  gx=584, gy=92, gl=300, ga=170, gly=80, ft=13, tx=58, ty=55, cx=44, cy=50, cr=5, fu=11, rx=20),
+    "celular": dict(W=640, H=790, cols=2, bw=276, bh=104, x0=36, dx=292, y0=110, dy=118, fl=15, fv=38, lx=22, ly=38, vy=84,
+                    gx=36, gy=520, gl=568, ga=220, gly=500, ft=19, tx=62, ty=68, cx=44, cy=62, cr=7, fu=14, rx=24),
+}
+
+
+def svg(d, layout="largo"):
+    L = LAYOUTS[layout]
     seq, maior = sequencias(d["dias"])
     ultimos = [n for _, n in d["dias"] if _ <= dt.date.today().isoformat()][-30:]
     topo = max(ultimos + [1])
@@ -102,19 +112,19 @@ def svg(d):
 
     blocos = []
     for i, (rotulo, valor) in enumerate(stats):
-        col, lin = i % 3, i // 3
-        x, y = 36 + col * 168, 92 + lin * 92
+        col, lin = i % L["cols"], i // L["cols"]
+        x, y = L["x0"] + col * L["dx"], L["y0"] + lin * L["dy"]
         atraso = f"{i * 0.12:.2f}s"
         blocos.append(
             f'<g class="entra" style="animation-delay:{atraso}">'
-            f'<rect x="{x}" y="{y}" width="156" height="78" rx="12" fill="#a78bfa" fill-opacity="0.07" stroke="#a78bfa" stroke-opacity="0.18"/>'
-            f'<text x="{x + 16}" y="{y + 30}" class="mono" font-size="10.5" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">{rotulo}</text>'
-            f'<text x="{x + 16}" y="{y + 62}" class="sans" font-size="26" font-weight="800" fill="#f5f3ff">{valor}</text>'
+            f'<rect x="{x}" y="{y}" width="{L["bw"]}" height="{L["bh"]}" rx="12" fill="#a78bfa" fill-opacity="0.07" stroke="#a78bfa" stroke-opacity="0.18"/>'
+            f'<text x="{x + L["lx"]}" y="{y + L["ly"]}" class="mono" font-size="{L["fl"]}" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">{rotulo}</text>'
+            f'<text x="{x + L["lx"]}" y="{y + L["vy"]}" class="sans" font-size="{L["fv"]}" font-weight="800" fill="#f5f3ff">{valor}</text>'
             f"</g>"
         )
 
     # grafico dos ultimos 30 dias
-    gx, gy, gl, ga = 584, 92, 300, 170
+    gx, gy, gl, ga = L["gx"], L["gy"], L["gl"], L["ga"]
     passo = gl / len(ultimos)
     barras = []
     for i, n in enumerate(ultimos):
@@ -128,7 +138,7 @@ def svg(d):
         )
 
     atualizado = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="{USUARIO} GitHub stats">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{L['W']}" height="{L['H']}" viewBox="0 0 {L['W']} {L['H']}" role="img" aria-label="{USUARIO} GitHub stats">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0916"/><stop offset="1" stop-color="#150d26"/></linearGradient>
     <radialGradient id="luz" cx="0.85" cy="0" r="0.7"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
@@ -142,17 +152,17 @@ def svg(d):
       @keyframes pulso {{ 0%,100% {{ opacity: .35; }} 50% {{ opacity: 1; }} }}
     </style>
   </defs>
-  <rect x="1" y="1" width="918" height="298" rx="20" fill="url(#bg)"/>
-  <rect x="1" y="1" width="918" height="298" rx="20" fill="url(#luz)"/>
-  <rect x="1.5" y="1.5" width="917" height="297" rx="20" fill="none" stroke="url(#borda)"/>
+  <rect x="1" y="1" width="{L['W'] - 2}" height="{L['H'] - 2}" rx="{L['rx']}" fill="url(#bg)"/>
+  <rect x="1" y="1" width="{L['W'] - 2}" height="{L['H'] - 2}" rx="{L['rx']}" fill="url(#luz)"/>
+  <rect x="1.5" y="1.5" width="{L['W'] - 3}" height="{L['H'] - 3}" rx="{L['rx']}" fill="none" stroke="url(#borda)"/>
 
-  <circle cx="44" cy="50" r="5" fill="#c084fc" class="pulso"/>
-  <text x="58" y="55" class="mono" font-size="13" font-weight="700" fill="#d8b4fe" letter-spacing="2.5">GITHUB IN NUMBERS</text>
-  <text x="884" y="55" text-anchor="end" class="mono" font-size="11" fill="#6d5fa0">updated {atualizado:%b %d, %H:%M}</text>
+  <circle cx="{L['cx']}" cy="{L['cy']}" r="{L['cr']}" fill="#c084fc" class="pulso"/>
+  <text x="{L['tx']}" y="{L['ty']}" class="mono" font-size="{L['ft']}" font-weight="700" fill="#d8b4fe" letter-spacing="2.5">GITHUB IN NUMBERS</text>
+  <text x="{L['W'] - 36}" y="{L['ty']}" text-anchor="end" class="mono" font-size="{L['fu']}" fill="#6d5fa0">updated {atualizado:%b %d, %H:%M}</text>
 
   {''.join(blocos)}
 
-  <text x="{gx}" y="80" class="mono" font-size="10.5" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">LAST 30 DAYS</text>
+  <text x="{gx}" y="{L['gly']}" class="mono" font-size="{L['fl']}" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">LAST 30 DAYS</text>
   <rect x="{gx}" y="{gy + ga + 1}" width="{gl}" height="1" fill="#a78bfa" fill-opacity="0.25"/>
   {''.join(barras)}
 </svg>
@@ -163,5 +173,8 @@ if __name__ == "__main__":
     dados = exemplo() if "--exemplo" in sys.argv else buscar()
     os.makedirs(os.path.dirname(SAIDA) or ".", exist_ok=True)
     with open(SAIDA, "w", encoding="utf-8") as f:
-        f.write(svg(dados))
-    print("Gerado:", SAIDA)
+        f.write(svg(dados, "largo"))
+    saida_celular = SAIDA.replace(".svg", "-mobile.svg")
+    with open(saida_celular, "w", encoding="utf-8") as f:
+        f.write(svg(dados, "celular"))
+    print("Gerado:", SAIDA, "e", saida_celular)
