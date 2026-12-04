@@ -1,8 +1,8 @@
-name: Cobrinha de contribuições
+name: Atualizar painel (cobrinha + números)
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # atualiza a cada 12 horas
+    - cron: "0 */6 * * *"   # atualiza a cada 6 horas
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,11 +14,20 @@ jobs:
   gerar:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake-roxa.svg?color_snake=#c084fc&color_dots=#2a1f45,#3b1f6e,#6d28d9,#8b5cf6,#c4b5fd
+
+      - name: Card de números
+        run: python .github/scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+          SAIDA: dist/stats.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
