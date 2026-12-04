@@ -92,12 +92,12 @@ def svg(d):
     topo = max(ultimos + [1])
 
     stats = [
-        ("CONTRIBUIÇÕES", d["contribuicoes"]),
+        ("CONTRIBUTIONS", d["contribuicoes"]),
         ("COMMITS", d["commits"]),
-        ("SEQUÊNCIA ATUAL", f"{seq} dia{'s' if seq != 1 else ''}"),
-        ("MAIOR SEQUÊNCIA", f"{maior} dia{'s' if maior != 1 else ''}"),
-        ("REPOSITÓRIOS", d["repos"]),
-        ("ESTRELAS", d["estrelas"]),
+        ("CURRENT STREAK", f"{seq} day{'s' if seq != 1 else ''}"),
+        ("LONGEST STREAK", f"{maior} day{'s' if maior != 1 else ''}"),
+        ("REPOSITORIES", d["repos"]),
+        ("STARS", d["estrelas"]),
     ]
 
     blocos = []
@@ -128,7 +128,7 @@ def svg(d):
         )
 
     atualizado = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Estatísticas de {USUARIO} no GitHub">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="{USUARIO} GitHub stats">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0916"/><stop offset="1" stop-color="#150d26"/></linearGradient>
     <radialGradient id="luz" cx="0.85" cy="0" r="0.7"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
@@ -148,11 +148,11 @@ def svg(d):
 
   <circle cx="44" cy="50" r="5" fill="#c084fc" class="pulso"/>
   <text x="58" y="55" class="mono" font-size="13" font-weight="700" fill="#d8b4fe" letter-spacing="2.5">GITHUB IN NUMBERS</text>
-  <text x="884" y="55" text-anchor="end" class="mono" font-size="11" fill="#6d5fa0">atualizado {atualizado:%d/%m %H:%M}</text>
+  <text x="884" y="55" text-anchor="end" class="mono" font-size="11" fill="#6d5fa0">updated {atualizado:%b %d, %H:%M}</text>
 
   {''.join(blocos)}
 
-  <text x="{gx}" y="80" class="mono" font-size="10.5" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">ÚLTIMOS 30 DIAS</text>
+  <text x="{gx}" y="80" class="mono" font-size="10.5" font-weight="700" fill="#8b7fbf" letter-spacing="1.4">LAST 30 DAYS</text>
   <rect x="{gx}" y="{gy + ga + 1}" width="{gl}" height="1" fill="#a78bfa" fill-opacity="0.25"/>
   {''.join(barras)}
 </svg>
