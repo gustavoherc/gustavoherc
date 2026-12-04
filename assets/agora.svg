@@ -27,9 +27,9 @@
     <text x="32" y="88" class="linha"><tspan fill="#4ade80">➜</tspan><tspan fill="#c084fc"> ~ </tspan><tspan fill="#ece8ff">gustavo --agora</tspan></text>
 
     <text x="32" y="130" class="linha" style="animation-delay:.3s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">estudando</tspan><tspan x="200"><tspan fill="#f5f3ff" font-weight="700">Python</tspan><tspan fill="#6d5fa0"> · </tspan><tspan fill="#f5f3ff" font-weight="700">JavaScript</tspan></tspan></text>
-    <text x="32" y="162" class="linha" style="animation-delay:.5s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">aprendendo</tspan><tspan x="200"><tspan fill="#ece8ff">lógica, algoritmos e estruturas de dados</tspan></tspan></text>
+    <text x="32" y="162" class="linha" style="animation-delay:.5s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">aprendendo</tspan><tspan x="200"><tspan fill="#ece8ff">Lógica, algoritmos e estruturas de dados</tspan></tspan></text>
     <text x="32" y="194" class="linha" style="animation-delay:.7s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">curso</tspan><tspan x="200"><tspan fill="#ece8ff">Ciência da Computação </tspan><tspan fill="#6d5fa0">— </tspan><tspan fill="#f0abfc">2º período</tspan></tspan></text>
-    <text x="32" y="226" class="linha" style="animation-delay:.9s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">objetivo</tspan><tspan x="200"><tspan fill="#ece8ff">criar projetos que resolvem problemas reais</tspan></tspan></text>
+    <text x="32" y="226" class="linha" style="animation-delay:.9s"><tspan fill="#c084fc">▸ </tspan><tspan fill="#8b7fbf">objetivo</tspan><tspan x="200"><tspan fill="#ece8ff">Criar projetos que resolvem problemas reais</tspan></tspan></text>
 
     <text x="32" y="268" class="linha" style="animation-delay:1.1s"><tspan fill="#4ade80">➜</tspan><tspan fill="#c084fc"> ~ </tspan><tspan fill="#c084fc" class="cursor">▍</tspan></text>
   </g>
